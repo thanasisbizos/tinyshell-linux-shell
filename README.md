@@ -106,3 +106,8 @@ help of Claude Code.
 Bug reports and pull requests are welcome. Please add a test for what you change
 and run `make test test-asan` first. The aim is to stay small and readable, so for
 a larger feature open an issue before you write it.
+
+## License
+
+[MIT](LICENSE). The lab assignment texts (`ekfonisi.txt` in each phase folder) are
+not part of it: they belong to whoever wrote the assignment.
